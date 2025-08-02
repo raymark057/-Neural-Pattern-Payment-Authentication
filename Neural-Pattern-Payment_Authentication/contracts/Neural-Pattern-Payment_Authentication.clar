@@ -276,7 +276,6 @@
     (ok (get balance (unwrap-panic (map-get? user-balances {user: user}))))
   )
 )
-
 ;; Authenticated Payment
 (define-public (make-authenticated-payment 
   (to principal) 
