@@ -59,7 +59,6 @@
   { user: principal }
   { balance: uint }
 )
-
 ;; Payment ID Counter
 (define-data-var next-payment-id uint u1)
 
