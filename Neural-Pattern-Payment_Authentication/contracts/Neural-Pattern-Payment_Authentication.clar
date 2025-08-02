@@ -259,7 +259,6 @@
     )
   )
 )
-
 ;; Deposit funds
 (define-public (deposit (amount uint))
   (let
