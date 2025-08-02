@@ -159,7 +159,6 @@
     {sum: (+ (get sum acc) squared-diff), mean: mean}
   )
 )
-
 ;; Calculate pattern complexity
 (define-private (calculate-complexity (data (list 100 uint)))
   (let
