@@ -182,7 +182,6 @@
     (min-uint data-len (max-uint u1 (/ avg u10)))
   )
 )
-
 ;; Count sequence changes - SIMPLIFIED VERSION
 (define-private (count-sequence-changes (data (list 100 uint)))
   (if (> (len data) u1)
