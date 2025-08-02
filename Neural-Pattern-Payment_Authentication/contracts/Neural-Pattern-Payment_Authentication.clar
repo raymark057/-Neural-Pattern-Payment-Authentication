@@ -41,7 +41,6 @@
     locked-until: uint
   }
 )
-
 ;; Payment Records
 (define-map payment-records
   { payment-id: uint }
