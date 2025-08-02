@@ -112,7 +112,6 @@
 (define-private (max-uint (a uint) (b uint))
   (if (> a b) a b)
 )
-
 ;; Pattern Strength Calculation (simplified neural network simulation)
 (define-private (calculate-pattern-strength (pattern-data (list 100 uint)))
   (let
