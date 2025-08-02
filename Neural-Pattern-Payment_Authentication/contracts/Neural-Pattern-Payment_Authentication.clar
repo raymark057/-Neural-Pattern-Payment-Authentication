@@ -86,7 +86,6 @@
         is-active: true
       }
     )
-    
     ;; Initialize user balance
     (map-set user-balances {user: user} {balance: u0})
     
